@@ -1,0 +1,7 @@
+.venv
+/shelf/
+/workspace.xml
+.idea
+*.ipynb*
+*.xlsx
+Reflectance.py
